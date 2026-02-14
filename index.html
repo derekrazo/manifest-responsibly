@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manifest Responsibly ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="stars" id="stars"></div>
+    <div class="sparkles" id="sparkles"></div>
+
+    <main class="container">
+        <header class="hero">
+            <div class="logo-icon">🔮</div>
+            <h1 class="title">Manifest Responsibly</h1>
+            <p class="tagline">Dear Katie, the universe operates on <strong>genie rules</strong>. You WILL get what you asked for. Just... not how you expected. So tell me what you're manifesting and I'll show you all the ways it can go sideways.</p>
+        </header>
+
+        <section class="input-section">
+            <label for="manifestation-input" class="input-label">
+                ✨ What are you manifesting? ✨
+            </label>
+            <div class="input-wrapper">
+                <textarea
+                    id="manifestation-input"
+                    placeholder="e.g., &quot;I want to work three days a week&quot; ...oh no, Katie..."
+                    rows="3"
+                    maxlength="500"
+                ></textarea>
+                <div class="char-count"><span id="char-count">0</span>/500</div>
+            </div>
+            <button id="submit-btn" class="submit-btn">
+                <span class="btn-text">🚨 Check for Loopholes 🚨</span>
+                <span class="btn-loading" id="btn-loading-text" style="display:none;">🌀 Consulting the Universe's Fine Print...</span>
+            </button>
+        </section>
+
+        <section class="result-section" id="result-section" style="display:none;">
+            <div class="result-header">
+                <div class="danger-meter" id="danger-meter">
+                    <span class="danger-label">SPECIFICITY DANGER LEVEL</span>
+                    <div class="meter-bar">
+                        <div class="meter-fill" id="meter-fill"></div>
+                    </div>
+                    <span class="danger-level" id="danger-level">CALCULATING...</span>
+                </div>
+            </div>
+            <div class="result-content" id="result-content"></div>
+            <button id="try-again-btn" class="try-again-btn">🔮 Manifest Something Else (Carefully This Time)</button>
+        </section>
+
+        <footer class="footer">
+            <p class="footer-small">Powered by Derek's AI twin. Close, but not perfect — he accepts zero liability for unhinged cosmic advice.<br><em>Be specific, or the cosmos WILL get creative.</em></p>
+        </footer>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
